@@ -1,0 +1,24 @@
+.logo {
+  text-decoration: none;
+  color: #4a1525;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.logo span {
+  color: #d17a8a;
+}
+
+.logo:hover {
+  color: #4a1525;
+}
+
+.logo-light {
+  color: #ffffff;
+}
+
+.logo-light span {
+  color: #ffd6df;
+}

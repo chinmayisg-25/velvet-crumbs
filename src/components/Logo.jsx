@@ -1,3 +1,4 @@
+import "../styles/Logo.css";
 function Logo({ light = false }) {
   return (
     <a
