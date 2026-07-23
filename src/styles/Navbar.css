@@ -1,0 +1,138 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  transition: all 0.35s ease;
+}
+
+.navbar.scrolled {
+  padding: 14px 8%;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 32px;
+}
+
+.nav-links ul li a {
+  text-decoration: none;
+  color: #3f2b22;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #b76e79;
+  transition: width 0.3s ease;
+}
+
+.nav-links ul li a:hover {
+  color: #b76e79;
+}
+
+.nav-links ul li a:hover::after {
+  width: 100%;
+}
+
+.order-btn {
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #d17a8a, #b76e79);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(183, 110, 121, 0.3);
+}
+
+.order-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(183, 110, 121, 0.45);
+}
+
+/* Mobile Button */
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #3f2b22;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 900px) {
+
+  .menu-btn {
+    display: block;
+    z-index: 1100;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    width: 270px;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+
+    flex-direction: column;
+    gap: 25px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,.12);
+
+    transition: .35s ease;
+  }
+
+  .nav-links.active {
+    right: 20px;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .order-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
